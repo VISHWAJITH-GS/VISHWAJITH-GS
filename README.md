@@ -64,20 +64,20 @@ class Vishwajith:
 <td width="50%" valign="top">
 
 ### 🤖 Jarvis Desktop Agent
-> [One line: what Jarvis does and for whom]
+> Voice-Controlled AI Desktop Assistant
 
-[One or two sentences on the problem it solves.]
+Eliminates repetitive manual work by translating natural language into multi-step workflows across desktop apps and browsers.
 
 **Highlights**
-- [Main capability, e.g. what tasks it can carry out]
-- [How you interact with it]
-- [A result you can back up: speed, task count, users]
+- Automates app control, web browsing, file management, and OS tasks
+- Supports real-time voice conversation and screen-aware actions
+- Passed **83 automated tests** for mouse and Windows UI control
 
 **Engineering**
-- [Language and framework]
-- [Model or LLM used]
-- [How it plans and runs actions]
-- [Safety or error handling]
+- **Stack:** Python, PyQt6, Asyncio, Playwright
+- **AI Models:** Google Gemini API & Gemini Live
+- **Architecture:** Observe → Plan → Execute → Verify → Recover loop
+- **Reliability:** Permission-gated actions, user confirmations, and bounded retries
 
 </td>
 <td width="50%" valign="top">
