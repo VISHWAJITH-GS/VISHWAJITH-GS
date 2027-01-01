@@ -63,6 +63,25 @@ class Vishwajith:
 <tr>
 <td width="50%" valign="top">
 
+### 🤖 Jarvis Desktop Agent
+> [One line: what Jarvis does and for whom]
+
+[One or two sentences on the problem it solves.]
+
+**Highlights**
+- [Main capability, e.g. what tasks it can carry out]
+- [How you interact with it]
+- [A result you can back up: speed, task count, users]
+
+**Engineering**
+- [Language and framework]
+- [Model or LLM used]
+- [How it plans and runs actions]
+- [Safety or error handling]
+
+</td>
+<td width="50%" valign="top">
+
 ### 🏫 TCE-Connect
 > Centralized Campus Event & Administration Platform
 
@@ -80,26 +99,10 @@ Replaces fragmented department communication channels across **12+ clubs**.
 - Built for **500+ active students**
 
 </td>
-<td width="50%" valign="top">
-
-### 🧹 AQRO
-> Intelligent Sanitation Routing & Triage System
-
-Automated civic grievance triage, developed during a **36-hour hackathon sprint**.
-
-**Impact**
-- ↓ **80%** manual routing overhead
-- ⚡ **Sub-second** status synchronization
-
-**Engineering**
-- NLP pipeline for unstructured civic complaints
-- Extracted urgency metadata
-- Automated grievance routing
-- Real-time status synchronization
-
-</td>
 </tr>
 </table>
+
+---
 
 ---
 
@@ -205,16 +208,7 @@ Worked on educational automation pipelines and software development workflows.
 
 **Core Fundamentals:** Object-Oriented Programming (OOP) · Database Management Systems · RESTful APIs · Data Structures · System Design
 
-### 📊 Current Focus
 
-```text
-Full-Stack Development     ███████████████████░░
-Machine Learning           ██████████████████░░░
-Software Engineering       █████████████████░░░░
-Scalable Systems           ████████████████░░░░░
-```
-
-Strengthening my ability to build **production-oriented full-stack applications**, integrate **machine-learning inference**, and design software that can scale beyond a prototype.
 
 ---
 
@@ -254,16 +248,26 @@ Strengthening my ability to build **production-oriented full-stack applications*
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=VISHWAJITH-GS&theme=transparent&hide_border=true" alt="GitHub streak" width="60%" />
+<!-- Yearly Contribution Graph -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VISHWAJITH-GS&theme=github_dark" alt="GitHub Contributions" width="98%" />
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/VISHWAJITH-GS/VISHWAJITH-GS/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="90%" />
+<!-- GitHub Stats and Languages by Commits -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VISHWAJITH-GS&theme=github_dark" alt="GitHub Stats" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=VISHWAJITH-GS&theme=github_dark" alt="Most Used Languages by Commits" width="48%" />
+
+<br><br>
+
+<!-- GitHub Streak -->
+<img src="https://streak-stats.demolab.com?user=VISHWAJITH-GS&theme=transparent&hide_border=true" alt="GitHub Streak" width="60%" />
+
+<br><br>
+
+<!-- Contribution Snake -->
+<img src="https://raw.githubusercontent.com/VISHWAJITH-GS/VISHWAJITH-GS/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="90%" />
 
 </div>
-
----
-
 <a name="connect"></a>
 
 ## 📬 Let's Connect
