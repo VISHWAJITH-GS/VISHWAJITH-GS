@@ -1,53 +1,292 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm VISHWAJITH G S</h1>
+<div align="center">
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B5B,50:004A7C,100:0066A1&height=200&section=header&text=Vishwajith%20GS&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&descColor=BFE3FF" alt="Vishwajith GS, AI/ML Engineer and Full Stack Developer" width="100%" />
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vishwajith-gs"><img src="https://www.gitskins.com/api/section/stats?username=vishwajith-gs&theme=github-dark&mode=dark" alt="vishwajith-gs's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=vishwajith-gs&background=0D1117&ring=58A6FF&fire=FFA657&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=BC8CFF&dates=8B949E&stroke=30363D&hide_border=true&cache_seconds=86400" alt="vishwajith-gs's GitHub Streak"  />
-</p>
+### Building intelligent systems with real-world impact
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=vishwajith-gs&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=vishwajith-gs&theme=github-dark&mode=dark" alt="VISHWAJITH G S's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=vishwajith-gs&theme=github-dark&mode=dark" alt="vishwajith-gs's Activity Graph" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vishwajith%20GS-004A7C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishwajithgs/)
+[![GitHub](https://img.shields.io/badge/GitHub-VISHWAJITH--GS-002B5B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VISHWAJITH-GS)
+[![Email](https://img.shields.io/badge/Email-vishwajithgs006%40gmail.com-0066A1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishwajithgs006@gmail.com)
 
-## 🛠️ Languages & Tools
+<img src="https://komarev.com/ghpvc/?username=vishwajith-gs&label=Profile%20Views&color=0066A1&style=flat" alt="Profile Views" />
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+<br><br>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/nextdotjs/000000/FFFFFF" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+[About](#about) • [Projects](#projects) • [Experience](#experience) • [Tech Stack](#tech-stack) • [Education](#education) • [Achievements](#achievements) • [Analytics](#analytics) • [Connect](#connect)
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/express/000000/FFFFFF" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20VISHWAJITH%20G%20S" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<div align="center">
-  <!---->
 </div>
 
-<p align="center"><sub>VISHWAJITH G S</sub></p>
+---
 
-<p align="center"><sub>VISHWAJITH G S · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vishwajith-gs">GitSkins</a></sub></p>
+<a name="about"></a>
+
+## 🧑‍💻 About Me
+
+I'm a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, with a strong interest in building practical software products and intelligent systems.
+
+I enjoy working across the stack, from **frontend interfaces and REST APIs to databases and machine-learning inference pipelines**, and turning real-world problems into usable technical solutions.
+
+- 🔭 Working on **scalable backend architectures and full-stack ML inference systems**
+- 🌱 Learning **Advanced Data Structures, Distributed Systems & System Design**
+- 🤝 Looking to collaborate on **open-source FinTech, backend microservices, and NLP/ML pipelines**
+- 💬 Ask me about **Java, Python, Node.js, ML Pipelines, and Supabase / Relational Databases**
+
+```python
+class Vishwajith:
+    degree     = "B.E Computer Science Engineering (AI & ML)"
+    college    = "Thiagarajar College of Engineering — TCE'28"
+    cgpa       = 8.66
+    interests  = ["Full-Stack Web Development", "Machine Learning"]
+    focus      = ["Software Engineering", "ML Inference", "Scalable Systems"]
+    mission    = "Building intelligent systems with real-world impact"
+```
+
+<div align="center">
+
+<a href="https://vishwajith.vercel.app/" target="_blank">
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" alt="Portfolio" width="30%" />
+</a>
+
+**Click the cat to see my portfolio**
+
+</div>
+
+---
+
+<a name="projects"></a>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏫 TCE-Connect
+> Centralized Campus Event & Administration Platform
+
+Replaces fragmented department communication channels across **12+ clubs**.
+
+**Impact**
+- ↓ **80%** manual event distribution overhead
+- ↑ **40%** registration throughput and engagement
+
+**Engineering**
+- Indexed relational database schemas
+- JWT authentication
+- Row Level Security (RLS)
+- Centralized event registration workflows
+- Built for **500+ active students**
+
+</td>
+<td width="50%" valign="top">
+
+### 🧹 AQRO
+> Intelligent Sanitation Routing & Triage System
+
+Automated civic grievance triage, developed during a **36-hour hackathon sprint**.
+
+**Impact**
+- ↓ **80%** manual routing overhead
+- ⚡ **Sub-second** status synchronization
+
+**Engineering**
+- NLP pipeline for unstructured civic complaints
+- Extracted urgency metadata
+- Automated grievance routing
+- Real-time status synchronization
+
+</td>
+</tr>
+</table>
+
+---
+
+<a name="experience"></a>
+
+## 💼 Experience
+
+### Full Stack & Applied Machine Learning Intern
+**Ariv Executions** · June 2026 · Madurai
+
+Engineered a full-stack platform using **React and Node.js/Python**, integrating machine-learning inference endpoints to deliver real-time data predictions.
+
+- Implemented structured **RESTful API contracts**
+- Integrated ML inference endpoints into application workflows
+- Optimized state management for client requests
+- Worked toward low-latency model evaluation
+
+### Software Development Intern
+**Tarcin Robotic LLP** · June 2025 · Madurai
+
+Worked on educational automation pipelines and software development workflows.
+
+- Built Python pipelines converting complex textbook problems into executable code modules
+- Developed interactive simulations
+- Collaborated in an Agile team across two sprint cycles
+- Tracked bug resolution using OpenProject
+- Drafted system architecture diagrams
+
+---
+
+<a name="tech-stack"></a>
+
+## 🛠️ Tech Stack
+
+<table>
+<tr>
+<td width="25%"><b>Languages</b></td>
+<td>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+</tr>
+<tr>
+<td><b>Full Stack</b></td>
+<td>
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td><b>ML & Data</b></td>
+<td>
+
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td><b>Databases & Cloud</b></td>
+<td>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+**Core Fundamentals:** Object-Oriented Programming (OOP) · Database Management Systems · RESTful APIs · Data Structures · System Design
+
+### 📊 Current Focus
+
+```text
+Full-Stack Development     ███████████████████░░
+Machine Learning           ██████████████████░░░
+Software Engineering       █████████████████░░░░
+Scalable Systems           ████████████████░░░░░
+```
+
+Strengthening my ability to build **production-oriented full-stack applications**, integrate **machine-learning inference**, and design software that can scale beyond a prototype.
+
+---
+
+<a name="education"></a>
+
+## 🎓 Education
+
+| Institution | Program | Years | Score |
+|---|---|---|---|
+| **Thiagarajar College of Engineering**, Madurai, Tamil Nadu | B.E. Computer Science Engineering (AI & ML) | 2024 – 2028 | **CGPA: 8.66** |
+| **V.H.N. Higher Secondary School**, Madurai, Tamil Nadu | Class XII (HSC) | 2022 – 2024 | **95.1%** |
+
+---
+
+<a name="achievements"></a>
+
+## 🏆 Achievements & Certifications
+
+![1st Place](https://img.shields.io/badge/1st%20Place-IEEE%20CIS%20Vibe%20Coding%20Challenge%202026-fbbf24?style=flat-square)
+![1st Place](https://img.shields.io/badge/1st%20Place-Hackfest%202026-fbbf24?style=flat-square)
+
+![IBM](https://img.shields.io/badge/IBM-Generative%20AI%20Engineering%20Professional%20Certificate-0066A1?style=flat-square&logo=ibm&logoColor=white)
+![NPTEL](https://img.shields.io/badge/NPTEL-Python%20for%20Data%20Science-0066A1?style=flat-square&logo=python&logoColor=white)
+
+### 🎯 Leadership & Activities
+
+- **Department Ambassador**, Student Council
+- **Ambassador**, AI Consortium
+- **Joint Secretary**, Data Intelligence Club
+- **Office Bearer**, TCE Coders Club
+
+---
+
+<a name="analytics"></a>
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=VISHWAJITH-GS&theme=transparent&hide_border=true" alt="GitHub streak" width="60%" />
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/VISHWAJITH-GS/VISHWAJITH-GS/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="90%" />
+
+</div>
+
+---
+
+<a name="connect"></a>
+
+## 📬 Let's Connect
+
+I'm interested in **AI/ML, full-stack development, software engineering, hackathons, open source, and building technology that solves real-world problems.**
+
+<div align="center">
+
+<a href="https://www.leetcode.com/vishwajith-gs"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="35" width="45"/></a>&nbsp;
+<a href="https://www.geeksforgeeks.org/profile/vishwajiit0o0n"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks" height="35" width="45"/></a>&nbsp;
+<a href="https://www.hackerrank.com/vishwajiithoffi1"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="35" width="45"/></a>&nbsp;
+<a href="https://kaggle.com/vishwajithsivakumar"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="35" width="45"/></a>&nbsp;
+<a href="https://stackoverflow.com/users/33100429"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="35" width="45"/></a>&nbsp;
+<a href="https://dev.to/vishwajith_sivakumar_d801"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="Dev.to" height="35" width="45"/></a>&nbsp;
+<a href="https://dribbble.com/vishwajith_sivakumar_d801"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="Dribbble" height="35" width="45"/></a>&nbsp;
+<a href="https://instagram.com/thenameisvishwajiith"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="35" width="45"/></a>
+
+<br><br>
+
+<a href="https://www.codechef.com/users/goofy_lions_85"><img src="https://img.shields.io/badge/CodeChef-goofy__lions__85-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+
+### Build. Learn. Ship. Improve.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B5B,50:004A7C,100:0066A1&height=100&section=footer" alt="Footer" width="100%" />
+
+</div>
